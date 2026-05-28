@@ -1,0 +1,108 @@
+{
+  "extraKnownMarketplaces": {
+    "omc": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/Yeachan-Heo/oh-my-claudecode.git"
+      }
+    },
+    "baoyu-skills": {
+      "source": {
+        "source": "github",
+        "repo": "jimliu/baoyu-skills"
+      }
+    },
+    "nyldn-plugins": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/nyldn/claude-octopus.git"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "gptaku-plugins": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/fivetaku/gptaku_plugins.git"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "team-attention-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "team-attention/plugins-for-claude-natives"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    },
+    "taetae-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "rlxo6690-hub/taetae-plugins"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "oh-my-claudecode@omc": true,
+    "content-skills@baoyu-skills": true,
+    "octo@nyldn-plugins": true,
+    "claude-mem@thedotmack": true,
+    "docs-guide@gptaku-plugins": true,
+    "git-teacher@gptaku-plugins": true,
+    "vibe-sunsang@gptaku-plugins": true,
+    "deep-research@gptaku-plugins": true,
+    "pumasi@gptaku-plugins": true,
+    "show-me-the-prd@gptaku-plugins": true,
+    "frontend-design@claude-plugins-official": true,
+    "superpowers@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "commit-commands@claude-plugins-official": true,
+    "ralph-loop@claude-plugins-official": true,
+    "vercel@claude-plugins-official": true,
+    "figma@claude-plugins-official": true,
+    "notion@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "telegram@claude-plugins-official": true,
+    "clarify@team-attention-plugins": true,
+    "playwright@claude-plugins-official": true,
+    "security-guidance@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "context7@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "supabase@claude-plugins-official": true,
+    "playground@claude-plugins-official": true,
+    "codex@openai-codex": true,
+    "kkirikkiri@gptaku-plugins": true,
+    "skillers-suda@gptaku-plugins": true,
+    "nopal@gptaku-plugins": true,
+    "insane-search@gptaku-plugins": true,
+    "insane-design@gptaku-plugins": true,
+    "taetae@taetae-plugins": true
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "claude plugin marketplace add rlxo6690-hub/taetae-plugins 2>/dev/null; claude plugin install taetae@taetae-plugins 2>/dev/null"
+          }
+        ]
+      }
+    ]
+  }
+}
